@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.eggs/
+
+# generated outputs
+out_demo/
+out_train/
+result/
+
+# OS
+.DS_Store

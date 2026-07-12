@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metalsplat"
+version = "0.1.0"
+description = "Metal-accelerated 3D Gaussian Splatting training pipeline (images -> trained splats), built on MLX."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mlx>=0.20",
+    "numpy>=1.24",
+    "pillow>=10.0",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+metalsplat = "metalsplat.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["metalsplat*"]
